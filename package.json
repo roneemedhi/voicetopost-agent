@@ -1,0 +1,12 @@
+{
+  "name": "voicetopost-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Turns voice notes and transcripts into approved LinkedIn, X and Threads packs in your voice.",
+  "scripts": {
+    "test": "node tests/logic.test.mjs",
+    "build": "node -e \"console.log('static app, no build step, publish folder as-is')\"",
+    "serve": "python3 -m http.server 8804"
+  }
+}

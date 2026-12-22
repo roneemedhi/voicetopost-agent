@@ -1,0 +1,8 @@
+{
+  "app": "voicetopost-agent",
+  "status": "ok",
+  "version": "1.0.0",
+  "mode": "simulated-demo-enquiry-only",
+  "agent": "Voice-to-Post Agent",
+  "proposedUrl": "https://voicetopost.productbyronee.me"
+}

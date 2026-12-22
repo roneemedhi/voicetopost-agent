@@ -1,0 +1,2 @@
+export function makePosts(topic=''){const t=String(topic).trim()||'a lesson from building';return[{platform:'LinkedIn',text:`I learned ${t}. The useful part was not the tool, it was the workflow around it, the owner, and the metric.`},{platform:'X',text:`${t}. Small system, clear owner, measured result.`},{platform:'Threads',text:`Thinking about ${t} today. What would you test first?`}]}
+export function enquiryCheck(e){return Boolean(e&&e.name&&/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(e.email||'')&&e.message)}
