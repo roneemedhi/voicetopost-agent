@@ -20,4 +20,4 @@ Turns voice notes and transcripts into approved LinkedIn, X and Threads packs in
 ## Publish (only after Ronee approval)
 Create public repo `roneemedhi/voicetopost-agent`, push this folder, deploy Cloudflare Workers static assets with the included `wrangler.jsonc` (custom domain `voicetopost.productbyronee.me`), verify title, footer, demo and `/health.json` in a fresh tab.
 
-Footer: © Ronee Medhi · productbyronee.me · LinkedIn
+© Ronee Medhi · [productbyronee.me](https://productbyronee.me) · [LinkedIn](https://www.linkedin.com/in/roneemedhi)
