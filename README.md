@@ -2,7 +2,9 @@
 
 Turns voice notes and transcripts into approved LinkedIn, X and Threads packs in your voice.
 
-- Proposed live URL (not published yet): https://voicetopost.productbyronee.me
+🚀 **Live Interactive Demo:** [Launch App](https://voicetopost.productbyronee.me)  
+🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
+
 - Proposed repo: `roneemedhi/voicetopost-agent` (not created yet)
 - Buyer: Founders, coaches and podcasters
 - Pricing: ₹14,999 / $299 pilot month, 12 posts
