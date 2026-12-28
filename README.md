@@ -1,23 +1,48 @@
 # Voice-to-Post Agent
 
-Turns voice notes and transcripts into approved LinkedIn, X and Threads packs in your voice.
+An AI agent demo for turning voice notes and transcripts into approved LinkedIn, X and Threads post packs in your voice.
 
 🚀 **Live Interactive Demo:** [Launch App](https://voicetopost.productbyronee.me)  
 🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
 
-- Proposed repo: `roneemedhi/voicetopost-agent` (not created yet)
-- Buyer: Founders, coaches and podcasters
-- Pricing: ₹14,999 / $299 pilot month, 12 posts
-- Kill criteria: Kill if approval rate is under 50% after 2 weeks of voice tuning.
-- Status: local simulated demo, enquiry-only, no payments, no live messaging, no hardcoded password. Enquiries save to browser localStorage only; admin inbox exports JSON.
+![Voice-to-Post Agent demo turning a voice note into social post drafts](docs/preview-desktop.jpg)
 
-## Run locally
-`npm run serve` then open http://localhost:8804
+## Overview
 
-## Test
-`npm test`
+An AI agent demo for turning voice notes and transcripts into approved LinkedIn, X and Threads post packs in your voice.
 
-## Publish (only after Ronee approval)
-Create public repo `roneemedhi/voicetopost-agent`, push this folder, deploy Cloudflare Workers static assets with the included `wrangler.jsonc` (custom domain `voicetopost.productbyronee.me`), verify title, footer, demo and `/health.json` in a fresh tab.
+## Who it is for
 
-© Ronee Medhi · [productbyronee.me](https://productbyronee.me) · [LinkedIn](https://www.linkedin.com/in/roneemedhi)
+Founders, coaches and podcasters who think in voice notes but publish in writing.
+
+## Key Capabilities
+
+- Turns voice notes and transcripts into LinkedIn, X and Threads packs
+- Simulated demo, enquiry-only, with no live messaging
+- Enquiries save to browser localStorage only, with a JSON export from the demo inbox
+
+## Status and notes
+
+A pilot is listed at ₹14,999 or $299 for a pilot month of 12 posts, enquiry only while payments are paused, so do not pay yet. Enquire via [productbyronee.me](https://productbyronee.me). This is a simulated demo, not a live messaging service.
+
+## Tech Stack
+
+Static HTML, CSS and JavaScript, deployed as Cloudflare Workers static assets (`wrangler.jsonc`). No build step.
+
+## Quickstart
+
+```bash
+git clone https://github.com/roneemedhi/voicetopost-agent.git
+cd voicetopost-agent
+npm run serve
+```
+
+Then open http://localhost:8804. Tests: `npm test`.
+
+## Contributing
+
+Issues and pull requests are welcome. Keep changes focused, and never commit secrets or personal information.
+
+## Licence
+
+All rights reserved.
