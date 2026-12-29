@@ -7,6 +7,8 @@ An AI agent demo for turning voice notes and transcripts into approved LinkedIn,
 
 ![Voice-to-Post Agent demo turning a voice note into social post drafts](docs/preview-desktop.jpg)
 
+![Phone preview](docs/preview-phone.jpg)
+
 ## Overview
 
 An AI agent demo for turning voice notes and transcripts into approved LinkedIn, X and Threads post packs in your voice.
