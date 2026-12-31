@@ -1,0 +1,17 @@
+import assert from "node:assert";
+import { postPlan, clampNumber, enquiryCheck } from "../src/logic.js";
+assert.equal(clampNumber(2000000), 1000000);
+assert.equal(clampNumber(-50), 0);
+assert.equal(clampNumber("nope"), 0);
+assert.equal(clampNumber(Infinity), 0);
+const wild = postPlan("shipping weekly", 2000000);
+assert.equal(wild.volumeUsed, 1000000);
+assert.match(wild.note, /limited to 0 to 10,00,000/);
+assert.equal(wild.posts.length, 3);
+assert.equal(postPlan("x", -5).volumeUsed, 0);
+assert.equal(postPlan("x", "junk").volumeUsed, 0);
+assert.equal(postPlan().volumeUsed, 12);
+assert.equal(postPlan("x", 12).note, "");
+assert.equal(enquiryCheck({ name: "x".repeat(121), email: "a@b.co", message: "hi" }), false);
+assert.equal(enquiryCheck({ name: "A", email: "a@b.co", message: " " }), false);
+console.log("voicetopost-agent edge tests passed");
