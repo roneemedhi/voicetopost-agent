@@ -2,6 +2,7 @@
   "name": "voicetopost-agent",
   "compatibility_date": "2026-12-23",
   "workers_dev": true,
+  "previews": {},
   "routes": [
     {
       "pattern": "voicetopost.productbyronee.me",
